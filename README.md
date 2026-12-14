@@ -8,8 +8,6 @@ Landing page one-page en HTML/CSS/JS, avec configuration publique séparée et f
 - `css/styles.css` — tous les styles du site, séparés du HTML
 - `js/main.js` — thème clair/sombre et menu mobile
 - `js/realisations.js` — rendu dynamique du portfolio
-- `images/logo.jpg` — logo Snap Services, appelé depuis le CSS (`--logo-url`) partout où il apparaît : nav, hero, section « À propos », pied de page
-- `images/og-image.jpg` — image de partage (1200×630px) pour les aperçus WhatsApp/Facebook/LinkedIn, générée à partir du logo et de la palette de marque
 - `robots.txt` — autorise l'indexation, pointe vers le sitemap
 - `sitemap.xml` — plan du site (une seule URL, landing page one-page)
 - `README.md` — présentation du projet
@@ -69,10 +67,3 @@ La zone Contact est maintenant interactive : WhatsApp, e-mail, formulaire et lie
 Le formulaire collecte le nom (facultatif), l’adresse e-mail, un besoin de 1000 caractères maximum et, si renseigné, le lieu avec libellé/coordonnées/Place ID. L’envoi réel passe par la fonction serverless `/api/send-email`, qui archive d’abord la demande au format `.txt`, puis l’envoie via Gmail API avec l’e-mail du visiteur en `Reply-To`.
 
 La procédure complète et les variables d’environnement sont documentées dans `README-DEPLOIEMENT.md`. Aucun secret Gmail/Drive ne doit être placé dans les fichiers `config/*.js`.
-
-## Après la mise en ligne
-
-- Soumettre `sitemap.xml` dans Google Search Console
-- Vérifier le rendu du partage sur WhatsApp/Facebook/LinkedIn (og:image)
-- Tester le bouton de thème clair/sombre et le menu mobile sur un vrai
-  téléphone
